@@ -1,0 +1,1 @@
+{"name":"mirror-pairs-word-game","private":true,"scripts":{"test":"node tests/smoke.mjs"},"type":"module"}
